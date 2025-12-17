@@ -1,0 +1,4 @@
+TF Name	Color	Core Site	Affinity Data	Minimum Affinity
+ETS	blue	NNGGAWNN	03-visualizeTfSitesOnSequences/input_ets1-iupac=NNGGAWNN-norm-pbm.tsv	
+HOX	gold	NYNNTNAA	03-visualizeTfSitesOnSequences/03-input_hoxa13-pbm.tsv	0.12
+HAND	pink	CANNTG		

@@ -1,0 +1,4 @@
+site-id	tf-strength-type	tf-name	tf-definition	kmer-length	strand	start-set	wt-max-taken	wt-name	wt-group	wt-kmer	wt-strength	test-name-list	test-group-list	test-kmer-list	test-strength-list	test-strength-min	test-strength-max	control-name-list	control-group-list	control-kmer-list	control-strength-list	control-strength-min	control-strength-max	gof-delta	lof-delta	variant-effect	gof-rank	lof-rank
+0	core-affinity	ETS	NNGGAWNN	8	-	{23}	.	Human	human	CAGGATGT	0.52	[]	[]	[]	[]	.	.	['Mouse']	['mouse']	['CAGGATGT']	[0.52]	0.52	0.52		ablation	abl		1.0
+1	core-affinity	ETS	NNGGAWNN	8	-	{36}	.	Human	human	TTGGATAA	0.12	[]	[]	[]	[]	.	.	['Mouse']	['mouse']	['TTGGATAA']	[0.12]	0.12	0.12		ablation	abl		2.0
+2	core-affinity	ETS	NNGGAWNN	8	+	{0, 1}	.	.	.	.	.	['Python', 'Boa']	['serpintized', 'serpintized']	['ATGGAAGT', 'ATGGAAGT']	[0.13, 0.13]	0.13	0.13	[]	[]	[]	[]	.	.	de novo		dnv	1.0	

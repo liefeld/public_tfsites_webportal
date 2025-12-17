@@ -1,0 +1,13 @@
+Variant ID	Kmer ID	SNV Position (1-indexed)	Reference Nucleotide	Alternate Nucleotide	Kmer Start Position (1-indexed)	Kmer End Position (1-indexed)	Reference Kmer	Alternate Kmer	Site Direction	Reference Value	Alternate Value	Fold Change	SNV Effect
+04GA	GATA:1	4	G	A	2	9	AAGATAAC	AAAATAAC	+	7.38			del
+04GC	GATA:1	4	G	C	2	9	AAGATAAC	AACATAAC	+	7.38			del
+04GT	GATA:1	4	G	T	2	9	AAGATAAC	AATATAAC	+	7.38			del
+05AG	GATA:1	5	A	G	2	9	AAGATAAC	AAGGTAAC	+	7.38			del
+05AC	GATA:1	5	A	C	2	9	AAGATAAC	AAGCTAAC	+	7.38			del
+05AT	GATA:1	5	A	T	2	9	AAGATAAC	AAGTTAAC	+	7.38			del
+06TA	GATA:1	6	T	A	2	9	AAGATAAC	AAGAAAAC	+	7.38			del
+06TG	GATA:1	6	T	G	2	9	AAGATAAC	AAGAGAAC	+	7.38			del
+06TC	GATA:1	6	T	C	2	9	AAGATAAC	AAGACAAC	+	7.38			del
+07AG	GATA:1	7	A	G	2	9	AAGATAAC	AAGATGAC	+	7.38			del
+07AC	GATA:1	7	A	C	2	9	AAGATAAC	AAGATCAC	+	7.38			del
+07AT	GATA:1	7	A	T	2	9	AAGATAAC	AAGATTAC	+	7.38			del

@@ -1,0 +1,18 @@
+site-id	tf-strength-type	tf-name	tf-definition	kmer-length	strand	start-set	wt-max-taken	wt-name	wt-group	wt-kmer	wt-strength	test-name-list	test-group-list	test-kmer-list	test-strength-list	test-strength-min	test-strength-max	control-name-list	control-group-list	control-kmer-list	control-strength-list	control-strength-min	control-strength-max	gof-delta	lof-delta	variant-effect	gof-rank	lof-rank
+3	score-pwm	SPI1	MA0080.2	7	-	{13}	.	.	.	.	.	['ref_chr9_21842300_C']	['alt']	['AGGAAGA']	[0.87]	0.87	0.87	[]	[]	[]	[]	.	.	de novo		dnv	1.0	
+11	score-pwm	ETV5	MA0765.2	11	+	{5}	.	.	.	.	.	['ref_chr9_21842300_C']	['alt']	['GGTCTTCCTGC']	[0.85]	0.85	0.85	[]	[]	[]	[]	.	.	de novo		dnv	2.0	
+16	score-pwm	FLI1	MA0475.3	9	-	{15}	.	.	.	.	.	['ref_chr9_21842300_C']	['alt']	['GCAGGAAGA']	[0.85]	0.85	0.85	[]	[]	[]	[]	.	.	de novo		dnv	3.0	
+5	score-pwm	FLI1	MA0475.2	10	-	{15}	.	.	.	.	.	['ref_chr9_21842300_C']	['alt']	['GCAGGAAGAC']	[0.84]	0.84	0.84	[]	[]	[]	[]	.	.	de novo		dnv	4.0	
+12	score-pwm	ETV7	MA1708.2	9	-	{14}	.	.	.	.	.	['ref_chr9_21842300_C']	['alt']	['CAGGAAGAC']	[0.84]	0.84	0.84	[]	[]	[]	[]	.	.	de novo		dnv	5.0	
+17	score-pwm	GABPA	MA0062.4	10	+	{6}	.	.	.	.	.	['ref_chr9_21842300_C']	['alt']	['GTCTTCCTGC']	[0.84]	0.84	0.84	[]	[]	[]	[]	.	.	de novo		dnv	6.0	
+2	score-pwm	Gabpa	MA0062.2	11	-	{14}	.	.	.	.	.	['ref_chr9_21842300_C']	['alt']	['CAGGAAGACCA']	[0.83]	0.83	0.83	[]	[]	[]	[]	.	.	de novo		dnv	7.0	
+7	score-pwm	ETV4	MA0764.1	10	-	{15}	.	.	.	.	.	['ref_chr9_21842300_C']	['alt']	['GCAGGAAGAC']	[0.83]	0.83	0.83	[]	[]	[]	[]	.	.	de novo		dnv	8.0	
+8	score-pwm	ETV5	MA0765.1	10	-	{15}	.	.	.	.	.	['ref_chr9_21842300_C']	['alt']	['GCAGGAAGAC']	[0.83]	0.83	0.83	[]	[]	[]	[]	.	.	de novo		dnv	9.0	
+9	score-pwm	ETV7	MA1708.1	11	-	{16}	.	.	.	.	.	['ref_chr9_21842300_C']	['alt']	['TGCAGGAAGAC']	[0.83]	0.83	0.83	[]	[]	[]	[]	.	.	de novo		dnv	10.0	
+13	score-pwm	ETS1	MA0098.4	9	-	{15}	.	.	.	.	.	['ref_chr9_21842300_C']	['alt']	['GCAGGAAGA']	[0.83]	0.83	0.83	[]	[]	[]	[]	.	.	de novo		dnv	11.0	
+6	score-pwm	ETS1	MA0098.3	10	-	{15}	.	.	.	.	.	['ref_chr9_21842300_C']	['alt']	['GCAGGAAGAC']	[0.81]	0.81	0.81	[]	[]	[]	[]	.	.	de novo		dnv	12.0	
+15	score-pwm	ETV6	MA0645.2	9	-	{14}	.	.	.	.	.	['ref_chr9_21842300_C']	['alt']	['CAGGAAGAC']	[0.81]	0.81	0.81	[]	[]	[]	[]	.	.	de novo		dnv	13.0	
+4	score-pwm	ETV6	MA0645.1	10	-	{15}	.	.	.	.	.	['ref_chr9_21842300_C']	['alt']	['GCAGGAAGAC']	[0.8]	0.8	0.8	[]	[]	[]	[]	.	.	de novo		dnv	14.0	
+1	score-pwm	ETS1	MA0098.1	6	+	{8}	.	ref_chr9_21842300_G	ref	GTTCCT	0.9	['ref_chr9_21842300_C']	['alt']	['CTTCCT']	[0.99]	0.99	0.99	[]	[]	[]	[]	.	.	0.08999999999999997		inc	16.0	
+10	score-pwm	ETV4	MA0764.2	10	-	{15}	.	ref_chr9_21842300_G	ref	GCAGGAACAC	0.83	['ref_chr9_21842300_C']	['alt']	['GCAGGAAGAC']	[0.96]	0.96	0.96	[]	[]	[]	[]	.	.	0.13		inc	18.0	
+14	score-pwm	ETV1	MA0761.3	9	-	{15}	.	ref_chr9_21842300_G	ref	GCAGGAACA	0.81	['ref_chr9_21842300_C']	['alt']	['GCAGGAAGA']	[0.9]	0.9	0.9	[]	[]	[]	[]	.	.	0.08999999999999997		inc	17.0	

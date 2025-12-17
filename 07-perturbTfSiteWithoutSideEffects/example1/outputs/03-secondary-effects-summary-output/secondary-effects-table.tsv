@@ -1,0 +1,13 @@
+Variant ID	Position (1-indexed)	Reference Allele	Alternate Allele	Primary Effect	Secondary GOF Count	Secondary LOF Count	Maximum Secondary GOF Change	Maximum Secondary LOF Change
+04GA	4	G	A	del	0	0		
+04GC	4	G	C	del	0	0		
+04GT	4	G	T	del	0	0		
+05AC	5	A	C	del	0	0		
+05AG	5	A	G	del	0	0		
+05AT	5	A	T	del	1	0	0.05	
+06TA	6	T	A	del	0	0		
+06TC	6	T	C	del	0	0		
+06TG	6	T	G	del	0	0		
+07AC	7	A	C	del	0	0		
+07AG	7	A	G	del	0	0		
+07AT	7	A	T	del	0	0		
